@@ -1,0 +1,19 @@
+.Left {
+    background-color: grey;
+    width: 350px;
+    height: 89vh;
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+    align-items: center;
+}
+.main_text
+{
+    margin-top: 0px;
+    font-size: 40px;
+    color:white;
+}
+.text
+{
+    font-size: 20px;
+}
